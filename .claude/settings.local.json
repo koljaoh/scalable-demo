@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:de.scalable.capital)",
+      "Bash(npm create:*)",
+      "Bash(wsl -e bash -c \"cd /home/sekoja/projects/scalable-demo && npm create vite@latest . -- --template react\")",
+      "Bash(wsl -e bash -ic \"which node && which npm && node --version && npm --version\")",
+      "Bash(wsl -e bash -c \"export PATH=/home/sekoja/.nvm/versions/node/v22.14.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:$PATH && which node && node --version && npm --version\")",
+      "Bash(wsl -e bash -c \"ls /home/sekoja/.nvm/versions/node/ 2>/dev/null; ls /usr/local/bin/node 2>/dev/null; ls /usr/bin/node 2>/dev/null; find /home/sekoja -name node -type f 2>/dev/null | head -5; which node 2>/dev/null; echo PATH=$PATH\")",
+      "Bash(where node:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(wsl -e bash -c \"sleep 2 && cat /tmp/vite.log\")",
+      "Bash(wsl bash:*)",
+      "Bash(npm install:*)",
+      "Bash(wsl -e bash -c \"cd /home/sekoja/projects/scalable-demo && bash install.sh\")"
+    ]
+  }
+}
